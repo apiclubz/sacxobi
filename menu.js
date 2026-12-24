@@ -1,6 +1,6 @@
 const menu = [
   { name: "შოთი", price: 1.5 },
-  { name: "ლობიანი", price: 5 },
+  { name: "ლობიანი", price: 6 },
   { name: "ხაჭაპური", price: 6 },
   { name: "აჭარული", price: 9 }
 ];
